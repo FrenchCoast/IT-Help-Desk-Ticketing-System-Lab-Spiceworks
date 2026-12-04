@@ -96,43 +96,62 @@ Learn how to create, document, and categorize support tickets while understandin
 ### Screenshots
 
 <img width="1866" height="961" alt="image" src="https://github.com/user-attachments/assets/e48d951e-6ac7-475c-b69f-53ea2ec04495" />
+**Screenshot 1 – Ticket Creation & Configuration**
+
+Demonstrates creating a support ticket in Spiceworks by documenting the issue, identifying the user, assigning priority and category, and selecting an appropriate technician. Proper ticket configuration supports accurate documentation, efficient troubleshooting, and effective issue tracking.
 
 
-# 3. Lab 2 – [Lab Title]
+# 3. Lab 2 – [Ticket Closure]
 
 ### Objective
-[Explain the purpose of Lab 2.]
+[Ensure that a ticket is properly resolved & documented]
 
 ### Tasks Completed
-- [Task 1]
-- [Task 2]
-- [Task 3]
+- Confirm Resolution with User
+- Update ticket notes
+- Close ticket with proper resolution code
 
 ### Skills Practiced
-- [Skill 1]
-- [Skill 2]
+- Customer Communication & Follow-Up
+- Troubleshooting Documentation
+- Ticket Resolution Procedures
+- Ticket Status Management
+- Incident Tracking
 
 ### Screenshots
-_Add relevant screenshots._
+<img width="1868" height="970" alt="image" src="https://github.com/user-attachments/assets/a40f580f-3cda-4dc3-b2d6-5b90cacb8dce" />
+
+**Screenshot 2 – Ticket Communication & Resolution**
+
+Demonstrates the ticket resolution process in Spiceworks, including communicating troubleshooting findings to the user, documenting the solution, and updating ticket status. This workflow reinforces clear customer communication, accurate documentation, and proper ticket closure to ensure issues are resolved and recorded appropriately.
 
 ---
 
-# 4. Lab 3 – [Lab Title]
+# 4. Lab 3 – [Escalation Practice]
 
 ### Objective
-[Explain the purpose of Lab 3.]
+Understand how and when to escalate a ticket
+
+Scenario: A user cannot access the financial database. You've tried resetting credentials and basic network checks. 
 
 ### Tasks Completed
-- [Task 1]
-- [Task 2]
-- [Task 3]
+- When to escalate
+- To which team(e.g., Database admins, Network Team)
+- Info Included when escalating
 
 ### Skills Practiced
-- [Skill 1]
-- [Skill 2]
+- Ticket Escalation Procedures
+- Technical Documentation & Handoff
+- Interdepartmental Communication
 
 ### Screenshots
-_Add relevant screenshots._
+<img width="1870" height="969" alt="image" src="https://github.com/user-attachments/assets/e66da920-c448-4cd0-9dbf-017f6db7e3c6" />
+**Screenshot 3 – Escalated Ticket Creation**
+Demonstrates ticket creation used for this scenario. 
+
+<img width="1862" height="965" alt="image" src="https://github.com/user-attachments/assets/c807d667-1425-419f-a711-fd8d14047943" />
+**Screenshot 4 – Ticket Escalation**
+Demonstrates escalating a support ticket to the appropriate technician or support team when additional assistance is required. Provides detailed documentation of the issue, troubleshooting steps already performed, and relevant findings so the receiving team can quickly understand the situation. Ensures the assigned team can review the request, follow up with the user, and determine the next steps toward resolution.
 
 ---
 
