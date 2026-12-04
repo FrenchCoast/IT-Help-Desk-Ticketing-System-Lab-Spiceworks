@@ -95,6 +95,7 @@ Learn how to create, document, and categorize support tickets while understandin
   
 ### Screenshots
 
+<img width="1866" height="961" alt="image" src="https://github.com/user-attachments/assets/e48d951e-6ac7-475c-b69f-53ea2ec04495" />
 
 
 # 3. Lab 2 – [Lab Title]
